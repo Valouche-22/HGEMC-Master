@@ -1044,7 +1044,7 @@ const STEPS_DATA = [
           "3) Childe, Man Makes Himself, 1936 ; ampleur majeure mais lenteur de plusieurs milliers d'années, diffusion inégale.",
           "4) Argument : surplus, spécialisation, inégalités, besoin de compter et de gouverner ; chaînon vers les premiers États."
         ],
-        "tip": "Question type du sujet blanc : dater, situer, expliquer, puis discuter le mot « révolution »."
+        "tip": "Question type de l'épreuve : dater, situer, expliquer, puis discuter le mot « révolution »."
       }
     ]
   },
@@ -1463,14 +1463,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "democratie-athenienne",
         "title": "Ardoise — Athènes et Sparte",
-        "prompt": "Écris de mémoire :\n1) Définis la démocratie athénienne et le rôle de l'ecclésia.\n2) Présente les conditions de la citoyenneté et les groupes exclus.\n3) Explique l'action de Périclès (dates, misthos) et la critique des alliés de la ligue de Délos.\n4) Argumente en phrases rédigées, type sujet blanc : Athènes au Ve siècle est-elle une démocratie ? Réponds en deux temps, avec exemples.",
+        "prompt": "Écris de mémoire :\n1) Définis la démocratie athénienne et le rôle de l'ecclésia.\n2) Présente les conditions de la citoyenneté et les groupes exclus.\n3) Explique l'action de Périclès (dates, misthos) et la critique des alliés de la ligue de Délos.\n4) Argumente en phrases rédigées, comme à l'épreuve : Athènes au Ve siècle est-elle une démocratie ? Réponds en deux temps, avec exemples.",
         "checklist": [
           "1) Démos + cratos, gouvernement direct des citoyens à l'ecclésia, Clisthène, Ve siècle, Acropole.",
           "2) Homme, plus de 20 ans, père et mère athéniens (451), service militaire ; femmes, esclaves, métèques exclus.",
           "3) Stratège 443-429, misthos pour fonctions publiques ; tribut de Délos (478) détourné selon les alliés.",
           "4) Argument en deux temps : invention du pouvoir du peuple, mais minorité citoyenne et domination des alliés ; Sparte en contre-modèle."
         ],
-        "tip": "C'est la question du sujet blanc : définis, présente, puis nuance avec des exemples datés."
+        "tip": "C'est une question type de l'épreuve : définis, présente, puis nuance avec des exemples datés."
       }
     ]
   },
@@ -5318,7 +5318,7 @@ const MUSIQUE_STEPS_DATA = [
         "tag": "Mémo — Étape 5",
         "title": "La laïcité : liberté de conscience et égalité",
         "body": "Définition des notes : « liberté de conscience et égalité des citoyens quelque soit leurs convictions. L'école est protégée du prosélytisme. »\nBaubérot : la laïcité résulte d'un compromis pacificateur ; elle ne se confond ni avec l'athéisme ni avec l'agnostisme.\nLoi du 9 décembre 1905, séparation des Églises et de l'État, art. 2 : « La République ne salarie ni ne subventionne aucun culte ». Neutralité de l'État et de l'école publique.\nProsélytisme : volonté de convertir les autres à ses convictions, de faire pression pour les imposer.\nCharte de la laïcité à l'école : 2013, affichée et expliquée dans les établissements.",
-        "tip": "C'est la question type du sujet blanc : définir la laïcité + un exemple à l'école."
+        "tip": "C'est une question type de l'épreuve : définir la laïcité + un exemple à l'école."
       },
       {
         "type": "qcm",
@@ -5445,7 +5445,7 @@ const MUSIQUE_STEPS_DATA = [
           "3) Loi du 9 décembre 1905, séparation des Églises et de l'État, art. 2 cité ; charte de la laïcité à l'école, 2013.",
           "4) Paragraphe : définition, neutralité de l'école publique, exemple précis (élèves de convictions différentes, même enseignement, aucune pression)."
         ],
-        "tip": "Question type du sujet blanc : définition exacte d'abord, exemple à l'école ensuite."
+        "tip": "Question type de l'épreuve : définition exacte d'abord, exemple à l'école ensuite."
       }
     ]
   },
@@ -6437,139 +6437,6 @@ const MUSIQUE_EXAM_BANK_L2_S2 = [
   }
 ];
 
-const METHODOLOGIE = [
-  {
-    "title": "Le format de l'épreuve",
-    "body": "L'épreuve écrite comporte trois exercices, sur les contenus notionnels des trois parcours. L'exercice 1 porte sur l'EMC et vaut 5 points : ce sont des questions de connaissances. L'exercice 2 porte sur l'histoire et vaut 5 points : questions de connaissances également. L'exercice 3 porte sur la géographie et vaut 10 points : une première partie de connaissances, puis une question sur documents.\n\nDans les trois exercices, on te demande de définir, de dater, de situer et d'expliquer. Ce ne sont pas des QCM : les réponses sont rédigées, structurées, et appuyées sur des exemples précis, avec des dates, des lieux et des noms. Le vocabulaire disciplinaire doit être exact : les définitions apprises dans le cours sont le socle de chaque réponse."
-  },
-  {
-    "title": "Répondre à une question de connaissances",
-    "body": "Commence par la définition exacte de la notion, telle qu'elle figure dans ton cours. Enchaîne ensuite sur l'explication : à quoi sert cette notion, comment elle fonctionne, dans quel cadre elle s'inscrit. Termine par un ou deux exemples précis, datés et situés, qui montrent que tu sais mobiliser la notion et pas seulement la réciter.\n\nRéponds à la question posée, sans réciter tout le chapitre. Si la question demande de présenter Athènes au Ve siècle, une réponse organisée en deux ou trois idées, démocratie, citoyens, limites, vaut mieux qu'un catalogue. Une phrase d'introduction qui annonce ton propos, des idées séparées, et une phrase de conclusion courte donnent une réponse claire et complète."
-  },
-  {
-    "title": "Analyser un document en géographie",
-    "body": "Présente d'abord le document : sa nature (carte, photographie, texte, graphique, tableau), son auteur ou sa source si elle est indiquée, sa date, et le lieu ou le sujet représenté. Prélève ensuite les informations utiles : ce que le document montre concrètement, en citant des éléments précis, des chiffres, des lieux nommés.\n\nExplique ensuite avec tes connaissances du cours : relie ce que tu as prélevé aux notions, par exemple littoralisation, conflit d'usage, métropolisation ou fragmentation. Termine par une conclusion qui répond à la question et, si c'est pertinent, signale une limite du document : un point de vue, une date ancienne, un espace seulement partiellement représenté."
-  },
-  {
-    "title": "Gérer son temps et relire",
-    "body": "Répartis ton temps selon les points : l'exercice de géographie vaut la moitié de la note, il mérite environ la moitié du temps. Garde quelques minutes à la fin pour relire : vérifie les dates, l'orthographe des noms propres et des notions, et que chaque question a bien reçu une réponse.\n\nLes critères de correction sont l'exactitude des connaissances, la présence des notions attendues, la précision des exemples, la clarté et l'organisation de la réponse, et pour les documents, la qualité de l'analyse : nature, auteur, date, idée principale et limites. Une réponse courte mais exacte, définie et exemplifiée rapporte plus qu'une longue récitation approximative."
-  }
-];
-
-const SUJETS_BLANCS = [
-  {
-    "id": "sujet1",
-    "title": "Sujet blanc n°1",
-    "subtitle": "Au format du sujet blanc du cours : EMC 5 pts, histoire 5 pts, géographie 10 pts.",
-    "exercices": [
-      {
-        "title": "Exercice 1 — EMC : questions de connaissances",
-        "points": "5 points",
-        "questions": [
-          {
-            "q": "Définissez la laïcité et donnez un exemple de son application à l'école.",
-            "points": "2,5 points",
-            "correction": "La laïcité est la liberté de conscience et l'égalité des citoyens quelles que soient leurs convictions. L'État est neutre : il ne reconnaît, ne salarie ni ne subventionne aucun culte, selon la loi de séparation des Églises et de l'État de 1905, et chacun est libre de croire ou de ne pas croire. Jean Baubérot la présente comme un compromis pacificateur, à ne pas confondre avec l'athéisme ou l'agnosticisme.\n\nÀ l'école publique, la laïcité protège les élèves du prosélytisme : la charte de la laïcité à l'école, de 2013, rappelle que l'école est un lieu neutre où les convictions de chacun sont respectées et où aucun élève ne peut imposer ses croyances aux autres. Par exemple, les enseignements sont dispensés sans référence à une religion, et les élèves apprennent à vivre ensemble malgré leurs différences de convictions."
-          },
-          {
-            "q": "Présentez les droits et les devoirs du citoyen dans la République française.",
-            "points": "2,5 points",
-            "correction": "Le citoyen dispose de droits garantis par la République : la liberté, l'égalité devant la loi et la fraternité forment sa devise. La Déclaration des droits de l'homme et du citoyen de 1789 proclame ces droits, et son article 6 précise que la loi est l'expression de la volonté générale, à laquelle les citoyens concourent personnellement ou par leurs représentants. Le citoyen peut voter à partir de 18 ans, participer à la vie démocratique et s'engager, par exemple dans une association.\n\nEn contrepartie, il a des devoirs : respecter la loi, respecter autrui et les biens communs, et contribuer à l'intérêt général. Droits et devoirs sont liés : la liberté de chacun s'arrête là où commence celle des autres, et c'est le respect de règles communes qui permet de vivre ensemble dans une société juste."
-          }
-        ]
-      },
-      {
-        "title": "Exercice 2 — Histoire : questions de connaissances",
-        "points": "5 points",
-        "questions": [
-          {
-            "q": "Datez et expliquez la révolution néolithique.",
-            "points": "2,5 points",
-            "correction": "La révolution néolithique commence vers 10 000 av. J.-C., notamment dans le Croissant fertile, en Mésopotamie, puis se diffuse de façon inégale, en Chine, en Amérique et en Europe vers 5500 av. J.-C. Les humains domestiquent les plantes, blé et orge, et les animaux, mouton, chèvre, bœuf et porc : c'est la naissance de l'agriculture et de l'élevage.\n\nCe changement entraîne la sédentarisation : n'ayant plus besoin de se déplacer pour se nourrir, les humains fondent des villages, fabriquent de la poterie, polissent la pierre, et des inégalités sociales apparaissent. Le préhistorien Vere Gordon Childe a parlé de « révolution » en 1936, mais les historiens débattent le terme car le processus a duré plusieurs milliers d'années, contrairement à la révolution industrielle, accomplie en un siècle."
-          },
-          {
-            "q": "Présentez Athènes au Ve siècle av. J.-C. : démocratie, citoyens et limites.",
-            "points": "2,5 points",
-            "correction": "Au Ve siècle av. J.-C., Athènes est une cité-État démocratique. Clisthène lui a donné son organisation politique, et Périclès, stratège à partir de 443 av. J.-C., en est la figure marquante : une indemnité journalière permet aux citoyens de participer aux fonctions publiques. Les citoyens se réunissent à l'ecclésia pour décider des affaires de la cité : le pouvoir appartient au peuple, démos et cratos.\n\nMais cette démocratie a des limites fortes : la citoyenneté est réservée aux hommes nés d'un père et d'une mère athéniens, âgés de plus de 20 ans et ayant accompli leur service militaire. Les femmes, les esclaves et les métèques, étrangers résidant à Athènes, sont exclus du vote. La démocratie athénienne est donc un modèle fondateur, mais réservé à une minorité des habitants de la cité."
-          }
-        ]
-      },
-      {
-        "title": "Exercice 3 — Géographie : connaissances et documents",
-        "points": "10 points",
-        "questions": [
-          {
-            "q": "Définissez « habiter » et « littoral ».",
-            "points": "3 points",
-            "correction": "Habiter, c'est observer la façon dont les individus pratiquent, organisent et aménagent leurs espaces de vie. Les cinq piliers d'habiter sont se loger, se nourrir, travailler, se déplacer et se divertir. Habiter ne se réduit donc pas au logement : c'est l'ensemble des activités déployées dans un espace, en relation avec un milieu, c'est-à-dire la relation qu'une société entretient avec son environnement.\n\nLe littoral est un espace d'interface entre terre et mer. Il ne faut pas le confondre avec la côte, qui est la seule ligne de contact entre terre et mer : le littoral est un espace plus large, où se concentrent populations et activités, ce qu'on appelle la littoralisation."
-          },
-          {
-            "q": "À partir des documents, décrivez les aménagements des littoraux, expliquez leur attractivité, puis présentez les risques et conflits qui les menacent et les réponses apportées.",
-            "points": "7 points",
-            "documents": "Document A — Description d'une photographie du port de Rotterdam (Pays-Bas) : de vastes bassins creusés dans la terre, des quais bordés de grues et de conteneurs empilés, des entrepôts, des voies ferrées et des autoroutes qui relient le port à l'intérieur des terres. Des digues protègent les installations, construites en partie sur des terres gagnées sur la mer.\n\nDocument B — Description d'une photographie d'une station balnéaire française : une plage de sable bordée d'une digue-promenade, des immeubles de résidences secondaires face à la mer, un port de plaisance rempli de voiliers, et à l'arrière, un marais salant et une dune en partie érodée, protégée par des ganivelles et des panneaux interdisant le piétinement.\n\nDocument C — Repères du cours : environ deux tiers de la population mondiale vivent à moins de 100 km d'une côte ; la plupart des plus grandes métropoles mondiales sont situées sur une façade maritime ; la pêche, le commerce maritime et le tourisme sont les grandes activités littorales.",
-            "correction": "Les documents montrent des littoraux fortement aménagés. Le document A présente un grand port de commerce : bassins, quais, grues, conteneurs, entrepôts et liaisons ferroviaires et autoroutières, protégés par des digues, avec des terres gagnées sur la mer. Le document B montre un littoral touristique : plage, digue-promenade, résidences secondaires, port de plaisance, mais aussi un marais salant et une dune protégée. Le document C rappelle l'ampleur du phénomène : environ deux tiers de l'humanité vivent à moins de 100 km d'une côte.\n\nCette attractivité s'explique par les fonctions du littoral : habiter, travailler, circuler et se divertir. La pêche, le commerce maritime avec ses zones industrialo-portuaires, et le tourisme, démocratisé par les congés payés et les transports, concentrent populations et activités : c'est la littoralisation, ancienne et mondiale, visible aussi à Shanghai, Dubaï ou New York.\n\nMais ces espaces convoités sont fragiles. Touristes, pêcheurs, industriels et défenseurs de l'environnement entrent en conflit d'usage pour un même espace. Les aménagements détruisent les milieux, l'artificialisation progresse, et le réchauffement climatique élève le niveau des mers, accentue l'érosion et les tempêtes. Les réponses combinent protection, digues, protection des dunes comme sur le document B, aires marines protégées, et gestion intégrée des littoraux pour concilier activités et préservation."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "sujet2",
-    "title": "Sujet blanc n°2",
-    "subtitle": "Même format, autres notions : solidarité et numérique, écritures et romanisation, métropoles.",
-    "exercices": [
-      {
-        "title": "Exercice 1 — EMC : questions de connaissances",
-        "points": "5 points",
-        "questions": [
-          {
-            "q": "Définissez la solidarité et montrez comment elle se vit à l'école.",
-            "points": "2,5 points",
-            "correction": "La solidarité est le lien qui unit les membres d'une société et les conduit à s'entraider : chacun dépend des autres, c'est le lien d'interdépendance, et cette dépendance crée des responsabilités réciproques. Elle prolonge la fraternité, troisième terme de la devise républicaine, et se traduit par des pratiques concrètes : entraide, engagement associatif et bénévolat, mais aussi par des institutions, comme la protection sociale, qui organisent la solidarité à l'échelle du pays.\n\nÀ l'école, la solidarité se vit au quotidien : aider un camarade en difficulté, refuser de laisser un élève isolé, réagir face au harcèlement au lieu d'en être simple témoin. Elle construit les conditions d'une égalité réelle entre des individus différents, et fait passer de la simple coexistence à une société juste et solidaire."
-          },
-          {
-            "q": "Expliquez comment le droit à la vie privée est protégé, notamment dans le numérique.",
-            "points": "2,5 points",
-            "correction": "Chacun a droit au respect de sa vie privée, selon l'article 9 du Code civil, et la Convention internationale des droits de l'enfant de 1989, en son article 16, protège l'enfant de toute intrusion arbitraire dans sa vie privée. Ce droit couvre aussi le numérique : données personnelles, droit à l'image et traces laissées en ligne.\n\nPlusieurs protections existent : la CNIL veille au respect de la loi informatique et libertés, et le RGPD impose le consentement éclairé pour la collecte des données personnelles. La loi du 7 juillet 2023 fixe la majorité numérique à 15 ans : avant cet âge, l'inscription à un réseau social demande l'autorisation des parents. Il ne s'agit pas de diaboliser le numérique, qui joue un rôle de socialisation chez les adolescents, mais d'apprendre la responsabilité numérique."
-          }
-        ]
-      },
-      {
-        "title": "Exercice 2 — Histoire : questions de connaissances",
-        "points": "5 points",
-        "questions": [
-          {
-            "q": "Expliquez la naissance des premiers États et des premières écritures.",
-            "points": "2,5 points",
-            "correction": "Après la sédentarisation néolithique, les sociétés s'organisent en cités-États, villes fortifiées dotées d'une fiscalité, d'une organisation politique et d'une armée, comme à Sumer en Mésopotamie, avec ses ziggourats, ou en Égypte, gouvernée par le pharaon le long du Nil.\n\nC'est dans ce contexte de besoin de comptabilité, de religion et de droit que naît l'écriture : l'écriture cunéiforme sumérienne vers 3400-3300 av. J.-C., les hiéroglyphes en Égypte. Ses fonctions sont de compter et gérer, d'écrire les lois, comme le code d'Hammurabi vers 1750 av. J.-C., de garder la mémoire et d'affirmer le pouvoir. Plus tard, l'alphabet phénicien, vers 1050 av. J.-C., transmettra un système de consonnes aux Grecs, puis aux Étrusques et aux Romains : il ne faut pas confondre l'invention de l'écriture et celle de l'alphabet."
-          },
-          {
-            "q": "Définissez la romanisation et montrez qu'elle est un processus lent et inégal.",
-            "points": "2,5 points",
-            "correction": "La romanisation est la diffusion du mode de vie romain dans les provinces conquises : urbanisme, langue latine, culture, droit et religion. Après la guerre des Gaules menée par César de 58 à 50 av. J.-C., marquée par Alésia en 52, la Gaule celtique, avec ses peuples, ses druides et ses oppida, entre dans l'Empire d'Auguste, fondé en 27 av. J.-C., et connaît la pax romana, avec villes, voies et aqueducs.\n\nCe processus est lent et inégal : la culture grecque, ancienne et prestigieuse, est difficilement influencée, tandis qu'en Gaule le mélange culturel se fait vite et efficacement. La romanisation devient complète avec l'extension de la citoyenneté romaine, généralisée à tous les hommes libres de l'Empire par l'édit de Caracalla en 212 ap. J.-C., avant la chute de l'Empire d'Occident en 476 ap. J.-C."
-          }
-        ]
-      },
-      {
-        "title": "Exercice 3 — Géographie : connaissances et documents",
-        "points": "10 points",
-        "questions": [
-          {
-            "q": "Définissez la métropolisation et la fragmentation des métropoles.",
-            "points": "3 points",
-            "correction": "La métropolisation est le processus par lequel les grandes villes concentrent la population mais aussi les activités et les fonctions de commandement. Une métropole attire et rayonne au-delà de son territoire ; une mégapole est une très grosse ville mondiale, et une mégalopole un ensemble de mégapoles sur un territoire proche. Le processus est mondial mais inégal : exode rural massif dans les pays peu développés, croissance des grandes métropoles dans les pays riches, alors que plus de la moitié de l'humanité vit désormais en ville.\n\nLa fragmentation désigne les fortes inégalités internes aux métropoles : concentration politique et culturelle dans les centres anciens, étalement urbain en banlieue, bidonvilles dans les pays pauvres, et gentrification dans les pays développés, quand l'installation des populations aisées en centre-ville fait augmenter le coût de la vie et repousse les plus modestes en périphérie."
-          },
-          {
-            "q": "À partir des documents, décrivez l'organisation d'une métropole, expliquez ses inégalités, puis présentez les défis de durabilité qu'elle doit relever.",
-            "points": "7 points",
-            "documents": "Document A — Description d'une carte d'agglomération : au centre, un quartier d'affaires de tours, la bourse et les principaux musées ; autour, des quartiers d'habitation denses ; en périphérie, une vaste banlieue de pavillons et de zones d'activité, reliée au centre par autoroutes et lignes de train de banlieue ; un aéroport international à l'écart. Un quartier proche du centre est signalé comme « en cours de rénovation, prix en forte hausse », un autre, en bordure, comme « habitat précaire ».\n\nDocument B — Tableau fictif d'entraînement, revenus et pauvreté selon les quartiers d'une métropole : quartier d'affaires et centre rénové, revenu médian élevé, faible part de population sous le seuil de pauvreté ; banlieue pavillonnaire, revenu médian moyen ; quartier d'habitat précaire, revenu médian deux fois plus faible que le centre, forte part de population sous le seuil de pauvreté.\n\nDocument C — Repères du cours : les métropoles concentrent population, activités et fonctions de commandement ; gigantisme urbain, pollution, congestion des transports, insécurité et gestion des déchets y sont des problèmes majeurs ; les métropoles intègrent les objectifs de développement durable.",
-            "correction": "Le document A montre une organisation socio-spatiale différenciée : un centre concentrant quartier d'affaires, bourse et culture, des quartiers d'habitation, puis un étalement urbain de banlieues pavillonnaires et de zones d'activité, reliées par les transports, avec un aéroport international. C'est la métropolisation : la grande ville concentre population, activités et fonctions de commandement, et rayonne sur son territoire.\n\nLe document B révèle une métropole fragmentée : les revenus et la pauvreté varient fortement selon les quartiers. Le centre rénové, aux prix en forte hausse, illustre la gentrification, qui repousse les plus modestes vers la périphérie, tandis que l'habitat précaire concentre les plus pauvres, séparés des populations aisées, comme les bidonvilles dans les pays émergents. New York, étudiée en activité, illustre ce type de contrastes entre centre, quartiers pauvres et banlieues, sans que ses chiffres soient à apprendre.\n\nLe document C rappelle les défis : pollution, congestion, insécurité, déchets. Pour y répondre, les métropoles intègrent les objectifs de développement durable : favoriser le développement économique en réduisant les inégalités et en limitant le gaspillage des ressources, par exemple en développant les transports collectifs et en rénovant sans exclure les habitants modestes."
-          }
-        ]
-      }
-    ]
-  }
-];
 
 const ALL_SHEETS = [...NATURES_SHEETS, ...PHRASES_SHEETS, ...MUSIQUE_SHEETS];
 const MUSIQUE_SHEET_IDS = new Set(MUSIQUE_SHEETS.map((s) => s.id));
@@ -7895,8 +7762,7 @@ export default function App() {
       const labels = {
         parcours: `${topicLabel} — Parcours (${activeSteps.length} étapes)`,
         fiches: `${topicLabel} — Fiches de révision`,
-        examen: 'Évaluations /20',
-        epreuve: 'Méthodologie et sujets blancs'
+        examen: 'Évaluations /20'
       };
       setLiveContext({ screen: labels[tab] || 'Accueil', exercise: null });
     }
@@ -7986,8 +7852,7 @@ export default function App() {
                 {[
                   { id: 'parcours', label: 'Parcours' },
                   { id: 'fiches', label: 'Fiches' },
-                  { id: 'examen', label: 'Examen' },
-                  { id: 'epreuve', label: 'Sujets blancs' }
+                  { id: 'examen', label: 'Examen' }
                 ].map((item) => (
                   <button
                     key={item.id}
@@ -8027,7 +7892,7 @@ export default function App() {
 
           <main className="max-w-2xl mx-auto px-4 sm:px-5 py-5 sm:py-8 pb-36 sm:pb-24 space-y-6">
             {/* SÉLECTEUR DE CHAPITRE (UNIQUEMENT SUR PARCOURS ET FICHES) */}
-            {tab !== 'examen' && tab !== 'epreuve' && (
+            {tab !== 'examen' && (
               <div className="grid grid-cols-3 gap-1.5 p-1.5 rounded-2xl bg-stone-200/60 border border-[#E7E5E0]">
                 <button
                   type="button"
@@ -8199,7 +8064,6 @@ export default function App() {
               />
             )}
 
-            {tab === 'epreuve' && <EpreuveView />}
           </main>
 
           {/* BARRE DE NAVIGATION MOBILE FIXE EN BAS (3 ONGLETS) */}
@@ -8207,12 +8071,11 @@ export default function App() {
             className="sm:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur-md border-t border-[#E7E5E0] px-2 pt-1.5 pb-[max(0.5rem,env(safe-area-inset-bottom))]"
             aria-label="Navigation mobile"
           >
-            <div className="grid grid-cols-4 gap-1 max-w-md mx-auto">
+            <div className="grid grid-cols-3 gap-1 max-w-md mx-auto">
               {[
                 { id: 'parcours', label: 'Parcours', Icon: Map },
                 { id: 'fiches', label: 'Fiches', Icon: BookOpen },
-                { id: 'examen', label: 'Examen', Icon: GraduationCap },
-                { id: 'epreuve', label: 'Sujets', Icon: PenTool }
+                { id: 'examen', label: 'Examen', Icon: GraduationCap }
               ].map(({ id, label, Icon }) => {
                 const active = tab === id;
                 return (
@@ -9183,120 +9046,6 @@ function SheetsView({ topic }) {
 }
 
 
-
-// ============================================================================
-// ONGLET SUJETS BLANCS : méthodologie de l'épreuve + sujets rédigés corrigés
-// ============================================================================
-
-function EpreuveView() {
-  const [sujetId, setSujetId] = useState(SUJETS_BLANCS[0].id);
-  const [openMetho, setOpenMetho] = useState(0);
-  const [revealed, setRevealed] = useState({});
-  const sujet = SUJETS_BLANCS.find((s) => s.id === sujetId) || SUJETS_BLANCS[0];
-
-  return (
-    <div className="space-y-8">
-      <div>
-        <h1 className="text-xl sm:text-2xl font-bold text-[#1C1917]">Méthodologie de l'épreuve</h1>
-        <p className="text-xs sm:text-sm text-stone-500 mt-1">
-          Trois exercices rédigés : EMC 5 points, histoire 5 points, géographie 10 points avec documents.
-        </p>
-      </div>
-
-      <div className="space-y-2.5">
-        {METHODOLOGIE.map((m, i) => (
-          <div key={m.title} className="bg-white rounded-3xl border border-[#E7E5E0] overflow-hidden">
-            <button
-              onClick={() => setOpenMetho(openMetho === i ? -1 : i)}
-              className="w-full text-left px-5 py-4 flex items-center justify-between hover:bg-stone-50/60 transition"
-            >
-              <span className="font-semibold text-[#1C1917] text-sm sm:text-base">{m.title}</span>
-              {openMetho === i ? <ChevronUp className="w-4 h-4 text-stone-400 shrink-0" /> : <ChevronDown className="w-4 h-4 text-stone-400 shrink-0" />}
-            </button>
-            {openMetho === i && (
-              <div className="px-5 pb-5 space-y-3">
-                {m.body.split('\n\n').map((para, pi) => (
-                  <p key={pi} className="text-sm sm:text-base text-stone-700 leading-relaxed">{para}</p>
-                ))}
-              </div>
-            )}
-          </div>
-        ))}
-      </div>
-
-      <div>
-        <h2 className="text-xl sm:text-2xl font-bold text-[#1C1917]">Sujets blancs corrigés</h2>
-        <p className="text-xs sm:text-sm text-stone-500 mt-1">
-          Rédige ta réponse de mémoire, sur ardoise ou dans le cadre, puis révèle la correction modèle.
-        </p>
-      </div>
-
-      <div className="grid grid-cols-2 gap-1.5 p-1.5 rounded-2xl bg-stone-200/60 border border-[#E7E5E0]">
-        {SUJETS_BLANCS.map((s) => (
-          <button
-            key={s.id}
-            type="button"
-            onClick={() => { setSujetId(s.id); setRevealed({}); }}
-            className={`px-3 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition ${
-              sujetId === s.id ? 'bg-white text-[#1C1917] shadow-xs' : 'text-stone-500 hover:text-[#1C1917]'
-            }`}
-          >
-            {s.title}
-          </button>
-        ))}
-      </div>
-
-      <p className="text-xs sm:text-sm text-stone-500">{sujet.subtitle}</p>
-
-      {sujet.exercices.map((ex) => (
-        <div key={ex.title} className="space-y-3">
-          <div className="flex items-baseline justify-between gap-3">
-            <h3 className="font-bold text-[#1C1917] text-base sm:text-lg">{ex.title}</h3>
-            <span className="text-xs font-semibold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-full shrink-0">{ex.points}</span>
-          </div>
-          {ex.questions.map((qq, qi) => {
-            const key = `${sujet.id}-${ex.title}-${qi}`;
-            const open = Boolean(revealed[key]);
-            return (
-              <div key={key} className="bg-white rounded-3xl border border-[#E7E5E0] p-5 space-y-3">
-                <p className="text-sm sm:text-base font-medium text-[#1C1917] leading-relaxed">
-                  {qq.q} <span className="text-xs text-stone-400">({qq.points})</span>
-                </p>
-                {qq.documents && (
-                  <div className="p-4 rounded-2xl bg-[#FAF9F6] border border-[#E7E5E0] space-y-2.5">
-                    {qq.documents.split('\n\n').map((para, pi) => (
-                      <p key={pi} className="text-xs sm:text-sm text-stone-700 leading-relaxed">{para}</p>
-                    ))}
-                  </div>
-                )}
-                <textarea
-                  rows={5}
-                  placeholder="Rédige ta réponse ici, de mémoire : définition, explication, exemples précis…"
-                  className="w-full rounded-2xl border border-[#E7E5E0] bg-[#FAF9F6] px-4 py-3 text-sm text-[#1C1917] placeholder:text-stone-400 focus:outline-none focus:border-indigo-300"
-                />
-                <button
-                  type="button"
-                  onClick={() => setRevealed((r) => ({ ...r, [key]: !open }))}
-                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-indigo-700 hover:text-indigo-900 transition"
-                >
-                  <Eye className="w-3.5 h-3.5" />
-                  {open ? 'Masquer la correction modèle' : 'Révéler la correction modèle'}
-                </button>
-                {open && (
-                  <div className="p-4 rounded-2xl bg-emerald-50/80 border border-emerald-200 space-y-2.5">
-                    {qq.correction.split('\n\n').map((para, pi) => (
-                      <p key={pi} className="text-sm text-stone-800 leading-relaxed">{para}</p>
-                    ))}
-                  </div>
-                )}
-              </div>
-            );
-          })}
-        </div>
-      ))}
-    </div>
-  );
-}
 
 // ============================================================================
 // 10. ONGLET EXAMEN (3 ÉVALUATIONS SIMPLES + BARRE DE CHARGEMENT)
