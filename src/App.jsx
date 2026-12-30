@@ -9101,7 +9101,7 @@ function SheetsView({ topic }) {
         <div>
           <h1 className="text-2xl font-bold text-[#1C1917]">Fiches de cours</h1>
           <p className="text-sm text-stone-500 mt-1">
-            100 % fidèles à tes cours de sciences ({topic === 'natures' ? 'Histoire' : topic === 'phrases' ? 'Géographie' : 'EMC'}).
+            100 % fidèles à tes cours d'histoire-géographie-EMC ({topic === 'natures' ? 'Histoire' : topic === 'phrases' ? 'Géographie' : 'EMC'}).
           </p>
         </div>
         <button
